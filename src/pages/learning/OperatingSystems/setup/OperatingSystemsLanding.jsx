@@ -1,0 +1,23 @@
+import { Link } from 'react-router-dom'
+
+const sections = [
+    // Intro to OS
+    { name: 'What is an Operating System?', path: 'what-is-an-operating-system' },
+]
+
+export default function OperatingSystemsLanding() {
+    return (
+        <main>
+            <div className="container">
+                <h1>Operating Systems Sections</h1>
+                <ul>
+                    {sections.map(section => (
+                        <li key={section.path}>
+                            <Link to={`/operating-systems/${section.path}`}>{section.name}</Link>
+                        </li>
+                    ))}
+                </ul>
+            </div>
+        </main>
+    )
+}

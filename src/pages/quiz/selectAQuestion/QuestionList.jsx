@@ -140,6 +140,7 @@ export default function QuestionList() {
         introtocomp: () => import('../database/IntroToCompQuestions.js'),
         lowlevel: () => import('../database/LowLevelQuestions.js'),
         hardware: () => import('../database/HardwareQuestions.js'),
+        operatingSystems: () => import('../database/OperatingSystemsQuestions.js'),
         html: () => import('../database/HTMLQuestions.js'),
         js: () => import('../database/JavaScriptQuestions.js'),
         react: () => import('../database/ReactQuestions.js'),

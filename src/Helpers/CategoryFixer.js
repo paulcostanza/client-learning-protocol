@@ -44,6 +44,12 @@ export function fixGrammar(subject) {
             return "Linux"
         case "hardware":
             return "Hardware"
+        case "operating systems":
+        case "Operating Systems":
+        case "operatingsystems":
+        case "OperatingSystems":
+        case "operating-systems":
+            return "Operating Systems"
         default:
             return "Oops"
     }

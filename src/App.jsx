@@ -56,7 +56,6 @@ import Cybersecurity101 from './pages/cybersecurity/CyberSecurity101'
 import TerminalIntro from './pages/cybersecurity/TerminalIntro'
 import FileSystem from './pages/cybersecurity/FileSystem'
 
-
 // LowLevel
 import LowLevelLanding from './pages/learning/low-level/setup/LowLevelLanding'
 import LowLevelSectionLayout from './pages/learning/low-level/setup/LowLevelSectionLayout'
@@ -68,6 +67,10 @@ import HardwareLanding from './pages/learning/hardware/setup/HardwareLanding'
 import HardwareSectionLayout from './pages/learning/hardware/setup/LowLevelSectionLayout'
 import HardwareBinaryNumbers from './pages/learning/hardware/BinaryNumbers'
 
+// Operating Systems
+import OperatingSystemsLanding from './pages/learning/OperatingSystems/setup/OperatingSystemsLanding'
+import OperatingSystemsSectionLayout from './pages/learning/OperatingSystems/setup/OperatingSystemsSectionLayout'
+import OperatingSystemsWhatIsAnOperatingSystem from './pages/learning/OperatingSystems/WhatIsAnOperatingSystem'
 
 import ScrollToTop from './components/ScrollToTop'
 
@@ -274,6 +277,11 @@ function App() {
             <Route path='/hardware' element={<HardwareLanding />} />
             <Route path='/hardware' element={<HardwareSectionLayout />}>
               <Route path='binary-numbers' element={<HardwareBinaryNumbers />} />
+            </Route>
+
+            <Route path='/operating-systems' element={<OperatingSystemsLanding />} />
+            <Route path='/operating-systems' element={<OperatingSystemsSectionLayout />}>
+              <Route path='what-is-an-operating-system' element={<OperatingSystemsWhatIsAnOperatingSystem />} />
             </Route>
 
             <Route path='/html' element={<HTMLLanding />} />

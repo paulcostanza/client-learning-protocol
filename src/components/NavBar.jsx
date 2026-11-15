@@ -25,6 +25,7 @@ const learningSections = [
         sections: [
             { label: "Introduction to Computers", href: "/intro-to-comp" },
             { label: "Hardware", href: "/hardware" },
+            { label: "Operating Systems", href: "/operating-systems" },
             { label: "Low-Level", href: "/lowlevel" },
             { label: "CyberSecurity", href: "/cybersecurity" },
         ]

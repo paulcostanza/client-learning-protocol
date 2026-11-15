@@ -94,6 +94,7 @@ export default function SelectAQuestionFilter({
         { value: 'introtocomp', label: 'Intro To Comp' },
         { value: 'lowlevel', label: 'Low Level' },
         { value: 'hardware', label: 'Hardware' },
+        { value: 'operatingSystems', label: 'Operating Systems' },
         { value: 'html', label: 'HTML' },
         { value: 'js', label: 'JavaScript' },
         { value: 'react', label: 'React' },
