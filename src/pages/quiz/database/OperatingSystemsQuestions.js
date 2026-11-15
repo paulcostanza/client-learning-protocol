@@ -84,4 +84,78 @@ export default [
         answer: 'a faulty program could corrupt another program\'s memory or device state',
         description: `Protection depends on the OS restricting access to memory, devices, files, and other programs. Removing those restrictions would let a buggy or malicious app damage another app's data or misuse hardware.`
     },
+    {
+        id: 5,
+        type: 'checkbox',
+        category: 'operating-systems',
+        subcategory: 'running-a-program',
+        title: '',
+        question: `What is true about a program and a process?`,
+        options: [
+            'a program is a passive file',
+            'a process is a running instance with assigned state',
+            'a program is a scheduled task',
+            'a process is a program\'s executable file',
+            'a program owns a PID',
+            'a process only owns machine instructions',
+            'a program is loaded into the heap',
+            'a process remains stored on disk',
+            'a process is a passive file',
+            'a program is a running instance with assigned state',
+        ],
+        random: true,
+        answer: ['a program is a passive file', 'a process is a running instance with assigned state'],
+        description: `A program is passive code and data stored in a file. Starting it creates a process with an address space, CPU state, PID, permissions, and other managed resources.`
+    },
+    {
+        id: 6,
+        type: 'radio',
+        category: 'operating-systems',
+        subcategory: 'running-a-program',
+        title: '',
+        question: `A native executable is valid for the machine and depends on shared libraries. Which description best matches how it is prepared for execution?`,
+        options: [
+            'the OS validates the executable, and the loader prepares dependencies while code may be loaded on demand',
+            'the CPU parses the executable header and directly resolves all external library references',
+            'every executable page and required library is copied into physical memory before the kernel creates any process state',
+            'the shell stores the instructions in the heap and chooses the app\'s entry point',
+        ],
+        random: true,
+        answer: 'the OS validates the executable, and the loader prepares dependencies while code may be loaded on demand',
+        description: `The executable contains structured loading information, including its architecture, regions, entry point, and dependencies. The OS validates it, and the dynamic loader helps locate shared libraries and connect references.  \nModern systems do not need to copy every page into physical memory immediately, the CPU does not perform dynamic linking, and the shell does not construct the process heap nor selects the executable's declared entry point.`
+    },
+    {
+        id: 7,
+        type: 'radio',
+        category: 'operating-systems',
+        subcategory: 'running-a-program',
+        title: '',
+        question: `When a user runs \`python app.py\`, what execution path takes place?`,
+        options: [
+            'the OS converts \`app.py\` into native machine code before creating the python process',
+            'the OS starts the python interpreter, which initializes its runtime and then reads and exectues \`app.py\`',
+            'the shell executes \`app.py\` directly, while python provides libraries only after startup',
+            'the CPU treats the script as an executable format and begins at its declared entry point',
+        ],
+        random: true,
+        answer: 'the OS starts the python interpreter, which initializes its runtime and then reads and exectues \`app.py\`',
+        description: `The OS directly starts the python interpreter as a process. The interpreter performs runtime setup and reads the script to execute it.  \nThe OS does not first compile the script into a native executable, and the shell does not execute python source as machine instructions. A python source file is also not a native executable whose entry point the CPU can be use directly.`
+    },
+    {
+        id: 8,
+        type: 'radio',
+        category: 'operating-systems',
+        subcategory: 'running-a-program',
+        title: '',
+        question: `A process calls \`printf\` to display text in a terminal. Which sequence correctly identifies the user/kernel boundary?`,
+        options: [
+            'the library formats the text in user space, then a write system call transfers control to the kernel',
+            'the library formats the text and modifies the terminal using ordinary user-mode memory operations without entering the kernel',
+            'the kernel formats the text, returns to user space, and the library write directly to the terminal hardware',
+            'the scheduler formats the text, blocks the process, and asks the shell to copy the result ot the display',
+        ],
+        random: true,
+        answer: 'the library formats the text in user space, then a write system call transfers control to the kernel',
+        description: `\`printf\` normally performs formatting in user space. To request terminal output, the runtime or standard library issues a write system call, causing a controlled transfer into the kernel.`
+    },
 ]

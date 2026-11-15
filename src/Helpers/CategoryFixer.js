@@ -49,6 +49,7 @@ export function fixGrammar(subject) {
         case "operatingsystems":
         case "OperatingSystems":
         case "operating-systems":
+        case "operatingSystems":
             return "Operating Systems"
         default:
             return "Oops"

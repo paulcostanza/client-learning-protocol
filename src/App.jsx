@@ -71,6 +71,7 @@ import HardwareBinaryNumbers from './pages/learning/hardware/BinaryNumbers'
 import OperatingSystemsLanding from './pages/learning/OperatingSystems/setup/OperatingSystemsLanding'
 import OperatingSystemsSectionLayout from './pages/learning/OperatingSystems/setup/OperatingSystemsSectionLayout'
 import OperatingSystemsWhatIsAnOperatingSystem from './pages/learning/OperatingSystems/WhatIsAnOperatingSystem'
+import OperatingSystemsRunningAProgram from './pages/learning/OperatingSystems/RunningAProgram'
 
 import ScrollToTop from './components/ScrollToTop'
 
@@ -282,6 +283,7 @@ function App() {
             <Route path='/operating-systems' element={<OperatingSystemsLanding />} />
             <Route path='/operating-systems' element={<OperatingSystemsSectionLayout />}>
               <Route path='what-is-an-operating-system' element={<OperatingSystemsWhatIsAnOperatingSystem />} />
+              <Route path='running-a-program' element={<OperatingSystemsRunningAProgram />} />
             </Route>
 
             <Route path='/html' element={<HTMLLanding />} />
