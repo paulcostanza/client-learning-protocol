@@ -6,6 +6,7 @@ const sections = [
     // Intro to OS
     { name: 'What is an Operating System?', path: 'what-is-an-operating-system' },
     { name: 'Running A Program', path: 'running-a-program' },
+    { name: 'Setting Up Your Environment', path: 'setting-up-your-environment' },
 ]
 
 export default function OperatingSystemsSectionLayout() {

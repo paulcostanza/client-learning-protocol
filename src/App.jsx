@@ -72,6 +72,7 @@ import OperatingSystemsLanding from './pages/learning/OperatingSystems/setup/Ope
 import OperatingSystemsSectionLayout from './pages/learning/OperatingSystems/setup/OperatingSystemsSectionLayout'
 import OperatingSystemsWhatIsAnOperatingSystem from './pages/learning/OperatingSystems/WhatIsAnOperatingSystem'
 import OperatingSystemsRunningAProgram from './pages/learning/OperatingSystems/RunningAProgram'
+import OperatingSystemsSettingUpYourEnvironment from './pages/learning/OperatingSystems/SettingUpYourEnvironment'
 
 import ScrollToTop from './components/ScrollToTop'
 
@@ -284,6 +285,7 @@ function App() {
             <Route path='/operating-systems' element={<OperatingSystemsSectionLayout />}>
               <Route path='what-is-an-operating-system' element={<OperatingSystemsWhatIsAnOperatingSystem />} />
               <Route path='running-a-program' element={<OperatingSystemsRunningAProgram />} />
+              <Route path='setting-up-your-environment' element={<OperatingSystemsSettingUpYourEnvironment />} />
             </Route>
 
             <Route path='/html' element={<HTMLLanding />} />
