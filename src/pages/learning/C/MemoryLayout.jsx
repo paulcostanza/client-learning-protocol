@@ -1,8 +1,13 @@
 import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter'
 import { tomorrow } from 'react-syntax-highlighter/dist/esm/styles/prism'
-import MainMemoryLayout from '../../assets/C/MemoryLayout/main memory layout.png'
+import ReviewQuiz from '../../../components/ReviewQuiz.jsx'
+
+import MainMemoryLayout from '../../../assets/C/MemoryLayout/main memory layout.png'
 
 export default function MemoryLayout() {
+    const quizImports = {
+        c: () => import('../../../pages/quiz/database/CQuestions.js')
+    }
 
     const memoryExample = `#include <stdio.h>
 double f(int []);
@@ -66,6 +71,16 @@ double f(int list[])
             <p>
                 The memory organization ensures that each type of data is stored in the appropriate segment based on its scope, lifetime, and usage patterns, providing both efficiency and security for program execution.
             </p>
-        </div>
+
+            <br />
+
+            <h2>Review</h2>
+
+            <ReviewQuiz
+                quizImports={quizImports}
+                subcategory="memory-layout"
+            />
+
+        </div >
     )
 }

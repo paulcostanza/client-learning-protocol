@@ -1,7 +1,12 @@
 import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter'
 import { tomorrow } from 'react-syntax-highlighter/dist/esm/styles/prism'
+import ReviewQuiz from '../../../components/ReviewQuiz.jsx'
+
 
 export default function Pointers() {
+    const quizImports = {
+        c: () => import('../../../pages/quiz/database/CQuestions.js')
+    }
 
     const pointer101 = `int x = 5;
 int *ptr = &x;`
@@ -280,6 +285,17 @@ for (int i = 0; i < rows; ++i)
                     {pointerIsNull}
                 </SyntaxHighlighter>
             </div>
+
+            <br />
+
+            <h2>Review</h2>
+
+            <ReviewQuiz
+                quizImports={quizImports}
+                subcategory="pointers"
+            />
+
+
 
         </div>
 

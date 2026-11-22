@@ -1,11 +1,13 @@
 import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter'
 import { tomorrow } from 'react-syntax-highlighter/dist/esm/styles/prism'
+import ReviewQuiz from '../../../components/ReviewQuiz.jsx'
 import Table from '@mui/joy/Table'
 import Sheet from '@mui/joy/Sheet'
-import MemoryLayout from './MemoryLayout'
-import Pointers from './Pointers'
 
 export default function C() {
+    const quizImports = {
+        c: () => import('../../../pages/quiz/database/CQuestions.js')
+    }
 
     const simpleProgram = `int main() {
     return 0;
@@ -473,8 +475,15 @@ struct Point {
                         Even though we will be using C, this section is focused on memory management
                     </blockquote>
 
-                    <MemoryLayout />
-                    <Pointers />
+                    <br />
+
+                    <h2>Review</h2>
+
+                    <ReviewQuiz
+                        quizImports={quizImports}
+                        subcategory="intro-to-c"
+                    />
+
                 </div>
             </main>
         </>

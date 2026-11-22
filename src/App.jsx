@@ -33,7 +33,7 @@ import AboutCLP from './pages/about/clp/AboutCLP'
 import AboutMe from './pages/about/me/AboutMe'
 import UserProfile from './pages/user/profile/UserProfile'
 import NoPage from './pages/NoPage'
-import C from './pages/C/C'
+// import C from './pages/C/C'
 
 // Docker
 import DockerLanding from './pages/learning/docker/setup/DockerLanding'
@@ -127,6 +127,13 @@ import PythonDepthFirstSearch from './pages/learning/python/DepthFirstSearch'
 import PythonBreadthFirstSearch from './pages/learning/python/BreadthFirstSearch'
 import PythonTrie from './pages/learning/python/Trie'
 import PythonGraphsIntro from './pages/learning/python/GraphsIntro'
+
+// C
+import CLanding from './pages/learning/C/setup/CLanding'
+import CSectionLayout from './pages/learning/C/setup/CSectionLayout'
+import CIntroToC from './pages/learning/C/IntroToC'
+import CMemoryLayout from './pages/learning/C/MemoryLayout'
+import CPointers from './pages/learning/C/Pointers'
 
 // C++
 import CPlusPlusLanding from './pages/learning/cPlusPlus/setup/CPlusPlusLanding'
@@ -242,7 +249,7 @@ function App() {
               <Route path='storage' element={<DockerStorage />} />
             </Route>
 
-            <Route path='/c' element={<C />} />
+            {/* <Route path='/c' element={<C />} /> */}
 
             <Route path='/react' element={<ReactLanding />} />
             <Route path='react' element={<ReactSectionLayout />} >
@@ -338,6 +345,13 @@ function App() {
               <Route path='breadth-first-search' element={<PythonBreadthFirstSearch />} />
               <Route path='trie' element={<PythonTrie />} />
               <Route path='graphs-intro' element={<PythonGraphsIntro />} />
+            </Route>
+
+            <Route path='/c' element={<CLanding />} />
+            <Route path='/c' element={<CSectionLayout />} >
+              <Route path='intro-to-c' element={<CIntroToC />} />
+              <Route path='memory-layout' element={<CMemoryLayout />} />
+              <Route path='pointers' element={<CPointers />} />
             </Route>
 
             <Route path='/cpp' element={<CPlusPlusLanding />} />
