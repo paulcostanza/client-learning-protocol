@@ -1,7 +1,9 @@
 import { Link } from 'react-router-dom'
 
 const sections = [
+    // Phase 1 - Foundation
     { name: 'Intro to C', path: 'intro-to-c' },
+    { name: 'Variables & Data Types', path: 'variables-and-data-types' },
     { name: 'Memory Layout', path: 'memory-layout' },
     { name: 'Pointers', path: 'pointers' },
 ]

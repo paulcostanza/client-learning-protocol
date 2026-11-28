@@ -133,6 +133,7 @@ import PythonGraphsIntro from './pages/learning/python/GraphsIntro'
 import CLanding from './pages/learning/C/setup/CLanding'
 import CSectionLayout from './pages/learning/C/setup/CSectionLayout'
 import CIntroToC from './pages/learning/C/IntroToC'
+import CVariablesAndDataTypes from './pages/learning/C/VariablesAndDataTypes'
 import CMemoryLayout from './pages/learning/C/MemoryLayout'
 import CPointers from './pages/learning/C/Pointers'
 
@@ -350,6 +351,7 @@ function App() {
             <Route path='/c' element={<CLanding />} />
             <Route path='/c' element={<CSectionLayout />} >
               <Route path='intro-to-c' element={<CIntroToC />} />
+              <Route path='variables-and-data-types' element={<CVariablesAndDataTypes />} />
               <Route path='memory-layout' element={<CMemoryLayout />} />
               <Route path='pointers' element={<CPointers />} />
             </Route>

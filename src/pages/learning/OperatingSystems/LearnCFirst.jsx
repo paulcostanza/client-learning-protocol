@@ -22,17 +22,6 @@ int main(void) {
 
     const runHello = `./hello`
 
-    const basicCTyes = `int process_count = 4;
-long total_bytes = 4096;
-double cpu_usage = 72.5;
-char state = 'R';`
-
-    const sizeMatters = `printf("int: %zu bytes\\n", sizeof(int));
-printf("long: %zu bytes\\n", sizeof(long));`
-
-    const sizeMattersOutput = `int: 4 bytes
-long: 8 byes`
-
     const ifAndFor = `// if statement
 if (process_count > 10) {
     printf("Many processes are running\\n");
@@ -53,7 +42,7 @@ int result = add(10, 20);
 printf("%d\\n", result);`
 
     const voidFunction = `void print_message(void) {
-    printf("Operating systems are fun!\n");
+    printf("Operating systems are fun!\\n");
 }`
 
     const arraysInC = `int values[4] = {10, 20, 30, 40};
@@ -354,15 +343,15 @@ typedef struct {
 } Task;
 
 void print_task(const Task *task) {
-    printf("Task ID: %d\n", task->id);
-    printf("Name: %s\n", task->name);
+    printf("Task ID: %d\\n", task->id);
+    printf("Name: %s\\n", task->name);
 
     if (task->permissions & PERMISSION_READ) {
-        printf("Read permission enabled\n");
+        printf("Read permission enabled\\n");
     }
 
     if (task->permissions & PERMISSION_WRITE) {
-        printf("Write permission enabled\n");
+        printf("Write permission enabled\\n");
     }
 }
 
@@ -484,68 +473,7 @@ int main(void) {
                 <p>The <code>gcc</code> command usually performs all thses steps for you!</p>
             </blockquote>
 
-            <h2>Variables and basic types</h2>
 
-            <p>C is <strong>statically typed</strong>, which means every variable has a declared type.</p>
-
-            <div className="">
-                <SyntaxHighlighter language="c" style={tomorrow} className="code-snippet">
-                    {basicCTyes}
-                </SyntaxHighlighter>
-            </div>
-
-            <p>Common types include...</p>
-
-            <table className='html-table'>
-                <thead>
-                    <tr>
-                        <th>Type</th>
-                        <th>Used for</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><code>char</code></td>
-                        <td>Character or small integer</td>
-                    </tr>
-                    <tr>
-                        <td><code>int</code></td>
-                        <td>General-purpose integer</td>
-                    </tr>
-                    <tr>
-                        <td><code>long</code></td>
-                        <td>Larger integer</td>
-                    </tr>
-                    <tr>
-                        <td><code>float</code></td>
-                        <td>Single-precision decimal value</td>
-                    </tr>
-                    <tr>
-                        <td><code>double</code></td>
-                        <td>Double-precision decimal value</td>
-                    </tr>
-                </tbody>
-            </table>
-
-            <p>The exact size of some C types can vary between platforms. We use <code>sizeof</code> when the size matters:</p>
-
-            <div className="">
-                <SyntaxHighlighter language="c" style={tomorrow} className="code-snippet">
-                    {sizeMatters}
-                </SyntaxHighlighter>
-            </div>
-
-            <div className="">
-                <SyntaxHighlighter language="console" style={tomorrow} className="code-snippet">
-                    {sizeMattersOutput}
-                </SyntaxHighlighter>
-            </div>
-
-            <p>Here we have <code>uint32_t</code> representing an unsigned 32-bit integer, while <code>int64_t</code> represents a signed 64-bit integer.</p>
-
-            <blockquote>
-                <p>What was printed is what the sizes are on my machine. Give it a try and see what yours are!</p>
-            </blockquote>
 
             <h2>Control Flow and Functions</h2>
 
