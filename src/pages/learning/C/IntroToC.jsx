@@ -24,6 +24,11 @@ int main() {
 func_that_doesnt_exist("uh oh")
 print("finished")`
 
+    const variableExamples = `int process_count = 4;
+double cpu_usage = 72.5;
+char state = 'R';
+char *word = "Hello";`
+
     const howConstWorks = `int main() {
     const int x = 5;
     x = 10; // error
@@ -75,6 +80,12 @@ int max = a > b ? a : b;
 printf("max: %d\\n", max);
 // max: 10`
 
+    const sizeMatters = `printf("int: %zu bytes\\n", sizeof(int));
+printf("long: %zu bytes\\n", sizeof(long));`
+
+    const sizeMattersOutput = `int: 4 bytes
+long: 8 byes`
+
     const size_tExample = `size_t size = sizeof(int);
 // size will hold the number of bytes used by an int`
 
@@ -116,23 +127,23 @@ struct Point {
                     <p>The simplest C program is essentially:</p>
 
                     <div className="">
-                        <SyntaxHighlighter language="c" style={tomorrow} showLineNumbers
+                        <SyntaxHighlighter language="c" style={tomorrow}
                             wrapLines={true} className=" code-snippet">
                             {simpleProgram}
                         </SyntaxHighlighter>
                     </div>
 
                     <ul>
-                        <li>a function named <code>main</code> is always the entry point to a C program.</li>
+                        <li>Every executable C program includes a function named <code>main</code>, and it is always the entry point to the program.</li>
                         <li><code>int</code> is the return type of the function and is short for <strong>integer</strong>. Because this is the <code>main</code> function, the return value is the <em>exit code</em> of the program. <code>0</code> means success, anything else means failure.</li>
-                        <li>the opening bracket, <code>&#123;</code> is the start of the function body</li>
-                        <li><code>return 0</code> returns the <code>0</code> value (an integer) from the function. Again, this is the exit code because it is the <code>main</code> function.</li>
+                        <li>The opening bracket, <code>&#123;</code> is the start of the function body</li>
+                        <li>The value returned, <code>return 0</code> returns the <code>0</code> value (an integer) from the function. Again, this is the exit code because it is the <code>main</code> function.</li>
                         <li><code>;</code> at the end of <code>return 0;</code> is required in C to terminate statements</li>
                         <li>the closing bracket, <code>&#125;</code> denotes the end of the function's body</li>
                     </ul>
 
                     <h4>Print</h4>
-                    <p>Printing in C is done with a function called <code>printf</code> from the <code>stdio.h</code> (standard input/output) library with a lot of weird formatting rules. To use it, you need an <code>#include</code> at the top of your file, along with the <code>printf</code> inside of the function:</p>
+                    <p>Printing output in C is done with a function called <code>printf</code> from the <code>stdio.h</code>, the standard input-output library with a lot of weird formatting rules. To use it, you need an <code>#include</code> at the top of your file, along with the <code>printf</code> inside of the function:</p>
 
                     <div className="">
                         <SyntaxHighlighter language="c" style={tomorrow} showLineNumbers
@@ -162,13 +173,43 @@ struct Point {
 
                     <h2>Basic Types</h2>
 
+                    <p>C is <strong>statically typed</strong>, which means every variable has a declared type.</p>
+
                     <ul>
                         <li><code>int</code>: an integer</li>
                         <li><code>float</code>: a floating point number</li>
                         <li><code>char</code>: a character</li>
                         <li><code>char *</code>: an array of characters (think 'string')</li>
                     </ul>
-                    <p>Important to note that C does not allow you to change the type of an existing variable, but the value of a variable <em>is</em> allowed to change.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <div className="">
+                        <SyntaxHighlighter language="c" style={tomorrow}
+                            wrapLines={true} className=" code-snippet">
+                            {variableExamples}
+                        </SyntaxHighlighter>
+                    </div>
+
+                    <blockquote>
+                        <p>C does not allow you to change the type of an existing variable, but the value of a variable <em>is</em> allowed to change.</p>
+                    </blockquote>
+
 
                     <h4>Constants</h4>
 
@@ -395,6 +436,28 @@ struct Point {
                     <br />
 
                     <p>The actual sizes of these types can be determined using the <code>sizeof</code> operator in C for a specific platform. Even though it is used like a function, <code>sizeof</code> is technically a unary operator, and <em>not</em> a function.</p>
+
+                    <div className="">
+                        <SyntaxHighlighter language="c" style={tomorrow} showLineNumbers
+                            wrapLines={true} className=" code-snippet">
+                            {sizeMatters}
+                        </SyntaxHighlighter>
+                    </div>
+
+                    <div className="">
+                        <SyntaxHighlighter language="c" style={tomorrow} showLineNumbers
+                            wrapLines={true} className=" code-snippet">
+                            {sizeMattersOutput}
+                        </SyntaxHighlighter>
+                    </div>
+
+                    <p>Here we have <code>uint32_t</code> representing an unsigned 32-bit integer, while <code>int64_t</code> represents a signed 64-bit integer.</p>
+
+                    <blockquote>
+                        <p>What was printed is what the sizes are on my machine. Give it a try and see what yours are!</p>
+                    </blockquote>
+
+
 
                     <h2>Sizeof</h2>
 

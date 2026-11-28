@@ -5,6 +5,7 @@ const sections = [
     { name: 'What is an Operating System?', path: 'what-is-an-operating-system' },
     { name: 'Running A Program', path: 'running-a-program' },
     { name: 'Setting Up Your Environment', path: 'setting-up-your-environment' },
+    { name: 'Learn C First', path: 'learn-c-first' },
 ]
 
 export default function OperatingSystemsLanding() {

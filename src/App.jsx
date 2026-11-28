@@ -73,6 +73,7 @@ import OperatingSystemsSectionLayout from './pages/learning/OperatingSystems/set
 import OperatingSystemsWhatIsAnOperatingSystem from './pages/learning/OperatingSystems/WhatIsAnOperatingSystem'
 import OperatingSystemsRunningAProgram from './pages/learning/OperatingSystems/RunningAProgram'
 import OperatingSystemsSettingUpYourEnvironment from './pages/learning/OperatingSystems/SettingUpYourEnvironment'
+import OperatingSystemsLearnCFirst from './pages/learning/OperatingSystems/LearnCFirst'
 
 import ScrollToTop from './components/ScrollToTop'
 
@@ -249,8 +250,6 @@ function App() {
               <Route path='storage' element={<DockerStorage />} />
             </Route>
 
-            {/* <Route path='/c' element={<C />} /> */}
-
             <Route path='/react' element={<ReactLanding />} />
             <Route path='react' element={<ReactSectionLayout />} >
               <Route path='intro-to-react' element={<ReactIntro />} />
@@ -293,6 +292,7 @@ function App() {
               <Route path='what-is-an-operating-system' element={<OperatingSystemsWhatIsAnOperatingSystem />} />
               <Route path='running-a-program' element={<OperatingSystemsRunningAProgram />} />
               <Route path='setting-up-your-environment' element={<OperatingSystemsSettingUpYourEnvironment />} />
+              <Route path='learn-c-first' element={<OperatingSystemsLearnCFirst />} />
             </Route>
 
             <Route path='/html' element={<HTMLLanding />} />
