@@ -122,6 +122,22 @@ struct Point {
         <>
             <main>
                 <div className="container" id="space-on-top-of-page">
+                    <h1>What is C?</h1>
+
+                    <p>The C programming language is primarily used for system-level programming, embedded devices, and performance-cirtical software because it gives developers direct control over computer hardware and memory.</p>
+
+                    <p>Unlike higher-level languages such as python and javascript, C serves as the foundation layer underneath much of the world's computing infracture. You whould chose to use C for...</p>
+
+                    <ul>
+                        <li>Operating systems. C is the backbone for Linux, Windows, and macOS. C was originally created to specifically build the Unix operating system.</li>
+                        <li>Embedded systems and Internet of things devices. C powers the microcontrollers inside everyday electronics such as cards, TVs, medical devices, microwaves, and robotics.</li>
+                        <li>Device drivers and firmware. Any hardware components such as graphics cards, keyboards, and network adapters use C to communicate directly with a computer's OS.</li>
+                        <li>Databases. MySQL, PostgresSQL, and Oracle are written in C.</li>
+                        <li>Game engines and graphics. Performance-heavy video game engines and graphic libraries (OpenGL) use C to render visuals and calcualte physics without lag.</li>
+                        <li>Networking and web servers. Core internet infrastructure, network protocol stacks, and high-traffic web servers like Apache and Nginx.</li>
+                        <li>Compilers and even other languages. Many modern programming languages depend on C under the hood, such as Python's primary interpreter (CPython).</li>
+                    </ul>
+
 
                     <h2>C Program Structure</h2>
                     <p>The simplest C program is essentially:</p>
