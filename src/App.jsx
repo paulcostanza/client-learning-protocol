@@ -74,6 +74,7 @@ import OperatingSystemsWhatIsAnOperatingSystem from './pages/learning/OperatingS
 import OperatingSystemsRunningAProgram from './pages/learning/OperatingSystems/RunningAProgram'
 import OperatingSystemsSettingUpYourEnvironment from './pages/learning/OperatingSystems/SettingUpYourEnvironment'
 import OperatingSystemsLearnCFirst from './pages/learning/OperatingSystems/LearnCFirst'
+import OperatingSystemsEssentialSystemTools from './pages/learning/OperatingSystems/EssentialSystemTools'
 
 import ScrollToTop from './components/ScrollToTop'
 
@@ -294,6 +295,7 @@ function App() {
               <Route path='running-a-program' element={<OperatingSystemsRunningAProgram />} />
               <Route path='setting-up-your-environment' element={<OperatingSystemsSettingUpYourEnvironment />} />
               <Route path='learn-c-first' element={<OperatingSystemsLearnCFirst />} />
+              <Route path='essential-system-tools' element={<OperatingSystemsEssentialSystemTools />} />
             </Route>
 
             <Route path='/html' element={<HTMLLanding />} />

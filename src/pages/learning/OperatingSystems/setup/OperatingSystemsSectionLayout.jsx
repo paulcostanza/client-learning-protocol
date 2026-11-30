@@ -8,7 +8,7 @@ const sections = [
     { name: 'Running A Program', path: 'running-a-program' },
     { name: 'Setting Up Your Environment', path: 'setting-up-your-environment' },
     { name: 'Learn C First', path: 'learn-c-first' },
-
+    { name: 'Essential System Tools', path: 'essential-system-tools' },
 ]
 
 export default function OperatingSystemsSectionLayout() {
