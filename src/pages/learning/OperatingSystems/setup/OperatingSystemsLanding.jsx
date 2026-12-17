@@ -7,6 +7,8 @@ const sections = [
     { name: 'Setting Up Your Environment', path: 'setting-up-your-environment' },
     { name: 'Learn C First', path: 'learn-c-first' },
     { name: 'Essential System Tools', path: 'essential-system-tools' },
+    // Hardware Foundations
+    { name: 'CPU Execution', path: 'cpu-execution' },
 ]
 
 export default function OperatingSystemsLanding() {

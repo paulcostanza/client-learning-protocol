@@ -158,4 +158,59 @@ export default [
         answer: 'the library formats the text in user space, then a write system call transfers control to the kernel',
         description: `\`printf\` normally performs formatting in user space. To request terminal output, the runtime or standard library issues a write system call, causing a controlled transfer into the kernel.`
     },
+    {
+        id: 9,
+        type: 'radio',
+        category: 'operating-systems',
+        subcategory: 'cpu-execution',
+        title: 'Vendor to-do',
+        question: `A vendor wants the same C application to run natively on x86-64 and ARM systems. What must the vendor do?`,
+        options: [
+            'run one executable because identical source implies identical machine instructions',
+            'let each OS translate the executable during every instruction fetch',
+            'compile the source separately for each target instruction set'
+        ],
+        random: true,
+        answer: 'compile the source separately for each target instruction set',
+        description: `A compiler must generate machine instructions for the target processor architecture, so x86-64 and ARM normally need separate native builds.`
+    },
+    {
+        id: 10,
+        type: 'radio',
+        category: 'operating-systems',
+        subcategory: 'cpu-execution',
+        title: 'A, followed by B',
+        question: `An addition instruction has already been fetched. The CPU next identifies its operation and operand registers, then performs the arithmetic. Which two stages are occurring in order?`,
+        options: [
+            'decode, followed by execute',
+            'decode, followed by fetch',
+            'execute, followed by decode',
+            'execute, followed by fetch',
+            'fetch, followed by execute',
+            'fetch, followed by decode',
+        ],
+        random: true,
+        answer: 'decode, followed by execute',
+        description: `Decode identifies the instruction's operation and operands, and then execute performs the addition and updates the processor state.  
+
+Fetch has already retrieved the instruction, so another fetch is not the next step. Execution cannot precede identifying the operation, and compilation occurs before the program runs rather than inside the CPU's instruction cycle.`
+    },
+    {
+        id: 11,
+        type: 'radio',
+        category: 'operating-systems',
+        subcategory: 'cpu-execution',
+        title: 'Corruption',
+        question: `A function call reaches its target and finishes its calculation, but the saved return location has been corrupted. What most directly happens when the function returns?`,
+        options: [
+            'condition flags redirect execution to the caller\'s next instruction',
+            'the return changes the program counter to the corrupted saved address',
+            'the calling convention infers the caller from the argument registers',
+        ],
+        random: true,
+        answer: 'the return changes the program counter to the corrupted saved address',
+        description: `Return resumes execution by placing the saved return location into the program counter. If that location is corrupted, execution continues at an unintended address.
+        
+Condition flags govern conditional branches rather than function returns, and a calling convention specifies argument and return-value placement rather than discovering the caller dynamically.`
+    },
 ]

@@ -75,6 +75,7 @@ import OperatingSystemsRunningAProgram from './pages/learning/OperatingSystems/R
 import OperatingSystemsSettingUpYourEnvironment from './pages/learning/OperatingSystems/SettingUpYourEnvironment'
 import OperatingSystemsLearnCFirst from './pages/learning/OperatingSystems/LearnCFirst'
 import OperatingSystemsEssentialSystemTools from './pages/learning/OperatingSystems/EssentialSystemTools'
+import OperatingSystemsCPUExecution from './pages/learning/OperatingSystems/CPUExecution'
 
 import ScrollToTop from './components/ScrollToTop'
 
@@ -296,6 +297,7 @@ function App() {
               <Route path='setting-up-your-environment' element={<OperatingSystemsSettingUpYourEnvironment />} />
               <Route path='learn-c-first' element={<OperatingSystemsLearnCFirst />} />
               <Route path='essential-system-tools' element={<OperatingSystemsEssentialSystemTools />} />
+              <Route path='cpu-execution' element={<OperatingSystemsCPUExecution />} />
             </Route>
 
             <Route path='/html' element={<HTMLLanding />} />
