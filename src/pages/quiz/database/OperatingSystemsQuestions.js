@@ -213,4 +213,84 @@ Fetch has already retrieved the instruction, so another fetch is not the next st
         
 Condition flags govern conditional branches rather than function returns, and a calling convention specifies argument and return-value placement rather than discovering the caller dynamically.`
     },
+    {
+        id: 12,
+        type: 'radio',
+        category: 'operating-systems',
+        subcategory: 'privilege-levels',
+        title: 'Root user launch',
+        question: `A Linux process is launched by the root user. Which statement correctly describes its CPU privilege?`,
+        options: [
+            'it remains in user mode as its identity expands kernel-granted permissions and not CPU instruction privileges',
+            'it may directly modify kernel memory but must request permission before accessing devices',
+            'it executes in the most privileged ring, Ring 0, until it exits, while the kernel policiy limits its operations'
+        ],
+        random: true,
+        answer: 'it remains in user mode as its identity expands kernel-granted permissions and not CPU instruction privileges',
+        description: `Root is an operating-system identity, not a CPU privilege level. A root-owned process normally remains in user mode and must enter the kernel through controlled entry points.`
+    },
+    {
+        id: 13,
+        type: 'radio',
+        category: 'operating-systems',
+        subcategory: 'privilege-levels',
+        title: 'Config file request',
+        question: `A user-mode application requests data from a configuration file. How is the protected operation normally performed?`,
+        options: [
+            'the library grants temporary permission to issue commands to the storage controller',
+            'the application maps raw disk blocks into user space and checks permissions before reading them directly',
+            'a predfined entry transfers control to the kernel, which validates and performs the read',
+            'the scheduler starts a user process that may read unrestricted physical disk blocks'
+        ],
+        random: true,
+        answer: 'a predfined entry transfers control to the kernel, which validates and performs the read',
+        description: `The app enters the kernel through a predefined operating-system entry point. The kernel is what validates the path, permissions/operation, communicates with the file system/device, and then returns to user mode.`
+    },
+    {
+        id: 14,
+        type: 'radio',
+        category: 'operating-systems',
+        subcategory: 'privilege-levels',
+        title: 'No way Process A',
+        question: `Process A and Process B both execute in user mode. What primarily prevents Process A from directly loading data from Process B's private memory?`,
+        options: [
+            'Process B\'s pages become kernel-only whenever Process B is not currently scheduled',
+            'the kernel checks both processes\' user identities before permitting each user-space memory load',
+            'the CPU uses Process A\'s memory mappings, which do not permit access to Process B\'s private pages',
+        ],
+        random: true,
+        answer: 'the CPU uses Process A\'s memory mappings, which do not permit access to Process B\'s private pages',
+        description: `Both processes have the same user-mode CPU privilege, so privilege level alone cannot separate them. The OS configures distinct per-process memory mappings, and the CPU applies Process A's mappings while A runs.`
+    },
+    {
+        id: 15,
+        type: 'radio',
+        category: 'operating-systems',
+        subcategory: 'privilege-levels',
+        title: 'Larger is better',
+        question: `Why can writing one large buffer be more efficient than making many one-byte operating-system requests?`,
+        options: [
+            'it keeps the application in kernel mode until the entire output beffer becomes full',
+            'it prevents the CPU from selecting a different process\'s memory mappings during I/O',
+            'it converts each write into an ordinary function call that bypasses CPU privilege and memory checks',
+            'it amortizes entry, return, and request-validation costs across more data'
+        ],
+        random: true,
+        answer: 'it amortizes entry, return, and request-validation costs across more data',
+        description: `Each operating-system request can require controlled kernel entry, argument validation, service work, and a return to user mode. A larger buffer spreads those costs across more bytes.
+        
+Buffering does not bypass privilege checks, freeze memory-mapping selection, or leave the application executing in kernel mode while it fills a user-space buffer.`
+    },
+
 ]
+
+/* 
+MATCH QUESTIONS TO ADD
+
+1.) Match each privilege-related mechanism with its defining behavior
+
+- Privileged instruction: Causes a protection fault if user-mode code lacks permission to execute it
+- Kernel-only memory: Occupies mapped addresses whose permissions reuect user-mode access
+- Kernel mode: Allows trusted code to configure mappings, interrupts, and hardware devices
+- Predefined entry point: Provides a controlled path for requesting an operating-system service
+*/

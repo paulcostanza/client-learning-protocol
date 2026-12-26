@@ -11,6 +11,7 @@ const sections = [
     { name: 'Essential System Tools', path: 'essential-system-tools' },
     // Hardware Foundations
     { name: 'CPU Execution', path: 'cpu-execution' },
+    { name: 'Privilege Levels', path: 'privilege-levels' },
 ]
 
 export default function OperatingSystemsSectionLayout() {

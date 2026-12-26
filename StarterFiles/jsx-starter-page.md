@@ -12,6 +12,10 @@ export default function Backtracking() {
         <div className="container">
             <h1>Backtracking</h1>
 
+            {/* 
+            <p><img className="img-in-reading" src={CPUExecutionCycle} alt="fetch, decode, execute" /></p>
+            */}
+            
             <hr />
 
             <h2>Review</h2>

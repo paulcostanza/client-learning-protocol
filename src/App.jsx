@@ -76,6 +76,7 @@ import OperatingSystemsSettingUpYourEnvironment from './pages/learning/Operating
 import OperatingSystemsLearnCFirst from './pages/learning/OperatingSystems/LearnCFirst'
 import OperatingSystemsEssentialSystemTools from './pages/learning/OperatingSystems/EssentialSystemTools'
 import OperatingSystemsCPUExecution from './pages/learning/OperatingSystems/CPUExecution'
+import OperatingsystemsPrivilegeLevels from './pages/learning/OperatingSystems/PrivilegeLevels'
 
 import ScrollToTop from './components/ScrollToTop'
 
@@ -298,6 +299,7 @@ function App() {
               <Route path='learn-c-first' element={<OperatingSystemsLearnCFirst />} />
               <Route path='essential-system-tools' element={<OperatingSystemsEssentialSystemTools />} />
               <Route path='cpu-execution' element={<OperatingSystemsCPUExecution />} />
+              <Route path='privilege-levels' element={<OperatingsystemsPrivilegeLevels />} />
             </Route>
 
             <Route path='/html' element={<HTMLLanding />} />
