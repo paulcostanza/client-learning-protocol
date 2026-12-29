@@ -10,6 +10,7 @@ const sections = [
     // Hardware Foundations
     { name: 'CPU Execution', path: 'cpu-execution' },
     { name: 'Privilege Levels', path: 'privilege-levels' },
+    { name: 'Memory Hierarchy', path: 'memory-hierarchy' },
 ]
 
 export default function OperatingSystemsLanding() {

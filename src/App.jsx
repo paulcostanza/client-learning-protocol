@@ -77,6 +77,7 @@ import OperatingSystemsLearnCFirst from './pages/learning/OperatingSystems/Learn
 import OperatingSystemsEssentialSystemTools from './pages/learning/OperatingSystems/EssentialSystemTools'
 import OperatingSystemsCPUExecution from './pages/learning/OperatingSystems/CPUExecution'
 import OperatingsystemsPrivilegeLevels from './pages/learning/OperatingSystems/PrivilegeLevels'
+import OperatingsystemsMemoryHierarchy from './pages/learning/OperatingSystems/MemoryHierarchy'
 
 import ScrollToTop from './components/ScrollToTop'
 
@@ -300,6 +301,7 @@ function App() {
               <Route path='essential-system-tools' element={<OperatingSystemsEssentialSystemTools />} />
               <Route path='cpu-execution' element={<OperatingSystemsCPUExecution />} />
               <Route path='privilege-levels' element={<OperatingsystemsPrivilegeLevels />} />
+              <Route path='memory-hierarchy' element={<OperatingsystemsMemoryHierarchy />} />
             </Route>
 
             <Route path='/html' element={<HTMLLanding />} />
