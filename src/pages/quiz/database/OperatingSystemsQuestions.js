@@ -281,6 +281,76 @@ Condition flags govern conditional branches rather than function returns, and a 
         
 Buffering does not bypass privilege checks, freeze memory-mapping selection, or leave the application executing in kernel mode while it fills a user-space buffer.`
     },
+    {
+        id: 16,
+        type: 'radio',
+        category: 'operating-systems',
+        subcategory: 'memory-hierarchy',
+        title: 'Why the hierarchy?',
+        question: `Why do modern systems use a memory hierarchy rather than one memory technology for all data?`,
+        options: [
+            'it replaces volative main memory with a single persistent cache',
+            'it lets applications explicitly assign each variable to a particular L1 cache level',
+            'it makes persistent storage execute every instruction at CPU-register speed',
+            'it combines fast, costly small storage with slower, larger affordable storage',
+        ],
+        random: true,
+        answer: 'it combines fast, costly small storage with slower, larger affordable storage',
+        description: `No available technology is simultaneously as fast as registers, as large as storage, and inexpensive per byte. The heirarchy therefore combines small, fast levels near the CPU with larger, slower levels farther away.`
+    },
+    {
+        id: 17,
+        type: 'radio',
+        category: 'operating-systems',
+        subcategory: 'memory-hierarchy',
+        title: 'L3',
+        question: `A requested value is absent from registers, L1, and L2, but its cache line is present in L3. What happens next?`,
+        options: [
+            'the CPU uses a stale register value while the caches are searched',
+            'the search stops at L3, which supplies the cache line, dependent execution may wait',
+            'main memory supplies it because every L1 miss bypasses lower caches',
+            'the OS reads the value from persistent storage before execution resumes',
+        ],
+        random: true,
+        answer: 'the search stops at L3, which supplies the cache line, dependent execution may wait',
+        description: `A cache lookup stops at the first level containing the requested data, so an L3 hit avoids a main-memory access.`
+    },
+    {
+        id: 18,
+        type: 'radio',
+        category: 'operating-systems',
+        subcategory: 'memory-hierarchy',
+        title: 'Why you slow down?',
+        question: `A lookup table grows substantially, but the program performs the same number of searches with the same algorithm. Why might each search become slower?`,
+        options: [
+            'its active working set no longer fits in faster cache, increasing slower-level accesses',
+            'RAM became volatile once the table crossed a hardware-defined capacity boundary',
+            'the algorithm now performs more logical searches even though the workload is unchanged',
+            'the processor changed ordinary lookups into storage I/O operations for persistence',
+        ],
+        random: true,
+        answer: 'its active working set no longer fits in faster cache, increasing slower-level accesses',
+        description: `A larger active working set is less likely to remain in fast cache levels, so more accesses may reach lower caches or main memory. That raises latency even when the algorithm and operation count are unchanged.`
+    },
+    {
+        id: 19,
+        type: 'radio',
+        category: 'operating-systems',
+        subcategory: 'memory-hierarchy',
+        title: 'Expen$ive',
+        question: `Two cores repeatedly write a shared value located on one cache line. What hardware effect can make these writes expensive?`,
+        options: [
+            'each core can retain its private writeable copy until the threads finish synchronizing',
+            'the shared L3 serializes every instruction executed by the participating cores',
+            'coherence may transfer or invalidate the cache line as cores write it',
+            'the kernel writes each update through RAM to persistent storage for consistency',
+        ],
+        random: true,
+        answer: 'coherence may transfer or invalidate the cache line as cores write it',
+        description: `Cache-coherence protocols prevent cores from indefinitely using inconsistent cached copies. Repeated writes can therefore cause the line to be transferred between cores or other copies to be invalidated. 
+        
+The updates do not require persistent-storage writes, and a shared lower-level cache does not eliminate coherence work between private caches.`
+    },
 
 ]
 
@@ -288,9 +358,20 @@ Buffering does not bypass privilege checks, freeze memory-mapping selection, or 
 MATCH QUESTIONS TO ADD
 
 1.) Match each privilege-related mechanism with its defining behavior
+ category: 'operating-systems',
+ subcategory: 'privilege-levels',
 
 - Privileged instruction: Causes a protection fault if user-mode code lacks permission to execute it
 - Kernel-only memory: Occupies mapped addresses whose permissions reuect user-mode access
 - Kernel mode: Allows trusted code to configure mappings, interrupts, and hardware devices
 - Predefined entry point: Provides a controlled path for requesting an operating-system service
+
+2.) Match each locality concept or access pattern with its defining behavior
+ category: 'operating-systems',
+ subcategory: 'memory-hierarchy',
+
+- Temporal locality: Recently accessed data is likely to be accessed again soon
+- Spatial locality: Accessing one address predicts accesses to nearby addresses
+- Row-first C matrix traversal: Advances through adjacent elements within each stored row
+- Linked-list traversal: Follows pointers to nodes that may be scattered in memory
 */
