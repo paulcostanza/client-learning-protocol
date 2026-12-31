@@ -38,6 +38,7 @@ const sections = [
     { name: 'Breadth-First Search', path: 'breadth-first-search' },
     { name: 'Trie: Dictionary Version', path: 'trie' },
     { name: 'Graphs: Intro', path: 'graphs-intro' },
+    { name: 'Connected Components', path: 'connected-components' },
     // CLI
     // Automation
     // Data analysis: analyze large datasets, identify patterns, create visualizations with Pandas & NumPy

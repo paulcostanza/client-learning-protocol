@@ -40,6 +40,7 @@ const sections = [
     { name: 'Breadth-First Search', path: 'breadth-first-search' },
     { name: 'Trie: Dictionary Version', path: 'trie' },
     { name: 'Graphs: Intro', path: 'graphs-intro' },
+    { name: 'Connected Components', path: 'connected-components' },
     // APIs
 ]
 

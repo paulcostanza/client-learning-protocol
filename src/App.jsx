@@ -132,6 +132,7 @@ import PythonDepthFirstSearch from './pages/learning/python/DepthFirstSearch'
 import PythonBreadthFirstSearch from './pages/learning/python/BreadthFirstSearch'
 import PythonTrie from './pages/learning/python/Trie'
 import PythonGraphsIntro from './pages/learning/python/GraphsIntro'
+import PythonConnectedComponents from './pages/learning/python/ConnectedComponents'
 
 // C
 import CLanding from './pages/learning/C/setup/CLanding'
@@ -354,6 +355,7 @@ function App() {
               <Route path='breadth-first-search' element={<PythonBreadthFirstSearch />} />
               <Route path='trie' element={<PythonTrie />} />
               <Route path='graphs-intro' element={<PythonGraphsIntro />} />
+              <Route path='connected-components' element={<PythonConnectedComponents />} />
             </Route>
 
             <Route path='/c' element={<CLanding />} />

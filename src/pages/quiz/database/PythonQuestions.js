@@ -1301,4 +1301,93 @@ print(a + b)
         answer: '\`4\`',
         description: `The \`>6\` makes the value 6 total characters wide and lines it up on the right. \`ok\` takes up 2 of those 6 spots, with 4 spaces remaining.`
     },
+    {
+        id: 67,
+        type: 'input',
+        category: 'python',
+        subcategory: 'recursion',
+        title: 'f recursion III',
+        question: `What is the exact value of \`f(3)\`?
+~~~python
+def f(n):
+    return 1 if n <= 1 else f(n - 1) + f(n - 2)
+~~~`,
+        options: [""],
+        random: false,
+        answer: "3",
+        description: `Answer: \`3\`
+
+f(3) \n
+= f(2) + f(1) \n
+= f(1) + f(0) + f(1) \n
+= 1 + 1 + 1 \n
+= 3
+`
+    },
+    {
+        id: 68,
+        type: 'input',
+        category: 'python',
+        subcategory: 'recursion',
+        title: 'f recursion IV',
+        question: `What is the exact value of \`f(4)\`?
+~~~python
+def f(n):
+    return 1 if n <= 1 else f(n - 1) + f(n - 2)
+~~~`,
+        options: [""],
+        random: false,
+        answer: "5",
+        description: `Answer: \`5\`
+
+f(4) \n
+= f(3) + f(2) \n 
+= f(2) + f(1) + f(1) + f(0) \n
+= f(1) + f(0) + 1 + 1 + 1 \n
+= 1 + 1 + 3 \n
+= 5
+`
+    },
+    {
+        id: 69,
+        type: 'input',
+        category: 'python',
+        subcategory: 'recursion',
+        title: 'f recursion V',
+        question: `How many total times is \`f\` called when evaluating \`f(4)\`? Don't forget to count the first call!
+~~~python
+def f(n):
+    return 1 if n <= 1 else f(n - 1) + f(n - 2)
+~~~`,
+        options: [""],
+        random: false,
+        answer: "9",
+        description: `Answer: \`9\`
+
+To find the solution of \`f(4)\` let's expand:
+- f(4) = f(3) + f(2)
+- f(3) = f(2) + f(1)
+- f(2) = f(1) + f(0)
+- f(1) = 1
+- f(0) = 1
+
+Then work backward:
+- f(2) = 1 + 1 = 2
+- f(3) = 2 + 1 = 3
+- f(4) = 2 + 3 = 5
+
+Since we need to count every invocation, including repeated calls, we can represent this with a call tree:
+~~~
+f(4)                         1
+├── f(3)                     2
+│   ├── f(2)                 3
+│   │   ├── f(1)             4
+│   │   └── f(0)             5
+│   └── f(1)                 6
+└── f(2)                     7
+    ├── f(1)                 8
+    └── f(0)                 9
+~~~
+`
+    },
 ]
