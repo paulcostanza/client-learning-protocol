@@ -375,3 +375,12 @@ MATCH QUESTIONS TO ADD
 - Row-first C matrix traversal: Advances through adjacent elements within each stored row
 - Linked-list traversal: Follows pointers to nodes that may be scattered in memory
 */
+
+/*
+AI QUESTIONS TO ADD
+
+1.) Imagine a CPU needs to access a variable to perform an addition operation. If that variable is stored in RAM instead of a CPU register, why might the addition take longer?
+ category: 'operating-systems',
+ subcategory: 'privilege-levels',
+
+*/
